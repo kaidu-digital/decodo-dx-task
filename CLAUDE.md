@@ -35,8 +35,12 @@ time per URL, credits or cost used, and developer experience.
   `npm run scrape -- <provider> --dry-run` is free.
 - **Requests to 1dronas.lt**: at most 1 per second, direct (Store API, pages) or through a
   provider. `scrape()` waits at least 1 s between URL starts.
-- **Runners**: the user implements each provider runner from its docs. Do not fill in the stubs
-  unless the user asks.
+- **Runners** are built from each provider's official docs with plain `fetch` (no SDK): one
+  request per URL, no retries (a failure is a result), 120 s timeout, live fetch where the
+  provider has a cache option. Mapping changes only the format (string to number, relative to
+  absolute URL, HTML entities, stock values); it never corrects values. A field the provider
+  does not return is `null`. Change a runner only when the user asks. Doc links, errors and
+  gaps per provider are in `logs/api-friction.md`.
 - **Path 3 (MCP) trials** run in `~/Projects/Personal/decodo-mcp-trials/{decodo,firecrawl,zyte}/`,
   outside this repo, so they do not load this file. Never put a CLAUDE.md, notes, hints or data
   from this repo in those folders.
@@ -46,16 +50,17 @@ time per URL, credits or cost used, and developer experience.
 ```bash
 npm run groundtruth                          # rebuild data/groundtruth.json (6 requests to the shop)
 npm run scrape -- <provider> --dry-run       # list the URLs; no provider call
-npm run scrape -- <provider> [--target products|listing] [--limit N]
+npm run scrape -- <provider> [--target listing|products] [--limit N]
 npm run evaluate -- data/runs/<file>.json    # writes data/evals/<file>.eval.json
 npm run evaluate -- data/runs/<file>.json --listing-page 1   # score listing page 1 only (20 products)
-npm test                                     # secrets tests
+npm run compare                              # data/evals/*.json -> logs/results.md
+npm test                                     # secrets, mapping and parser tests
 npm run typecheck
 ```
 
-`scrape` targets: `products` = the 69 product pages from the ground truth (default);
-`listing` = the 4 category listing pages (`listing` in the ground truth). `--limit N` = debug subset of product pages, edge cases
-first; it depends on the current ground truth, so compare providers on full runs only.
+`scrape` targets: `listing` = the 4 category listing pages (`listing` in the ground truth,
+default); `products` = the 69 product pages. `--limit N` = debug subset of product pages, edge
+cases first; it depends on the current ground truth, so compare providers on full runs only.
 
 Node 24 or later runs the `.ts` files directly (type stripping). There is no build step.
 Imports use `.ts` extensions. Use only erasable TypeScript syntax: no `enum`, no `namespace`,
@@ -66,19 +71,26 @@ no constructor parameter properties. Scripts start through `runMain()` from `src
 
 | Path | Content |
 | --- | --- |
-| `src/schema.ts` | `ProductSchema`: the contract for every runner. Also JSON Schema forms for LLM extraction. |
+| `src/schema.ts` | `ProductSchema`: the contract for every runner (`availability` is nullable: null = not returned). Also JSON Schema forms for LLM extraction. |
 | `src/groundtruth.ts` | Ground truth builder and `GroundTruthSchema`. |
 | `src/url.ts` | `SHOP_ORIGIN`, `normalizeUrl()` (the product match key). |
 | `src/runners/types.ts` | `ProviderRunner`, `RunnerOutput`, `ScrapeResultSchema` (= run file format). |
 | `src/runners/index.ts` | `scrape(provider, urls, options?)` and `saveRun(result)`. |
-| `src/runners/{decodo,firecrawl,zyte}.ts` | Stubs. |
+| `src/runners/decodo.ts` | `POST data.decodo.com/v1/scrape` (default settings), HTML parsed by `decodo-parse.ts`. |
+| `src/runners/decodo-parse.ts` | Our WooCommerce card parser. Decodo's accuracy measures this parser, not Decodo. |
+| `src/runners/firecrawl.ts` | `POST api.firecrawl.dev/v2/scrape`, JSON format with `productListJsonSchema` and the field rules, `maxAge: 0`. |
+| `src/runners/zyte.ts` | `POST api.zyte.com/v1/extract`, `productList` with `extractFrom: "httpResponseBody"`. No availability. |
+| `src/runners/mapping.ts` | Format-only mapping helpers shared by the runners. |
+| `src/**/*.test.ts` | Unit tests (`node --test`), small hand-made fixtures. |
 | `src/run.ts` | CLI: one provider, full or debug run, saves to `data/runs/`. |
-| `src/evaluate.ts` | Field-by-field evaluation (skeleton). Reads api and mcp run files. |
+| `src/evaluate.ts` | Field-by-field evaluation. Reads api and mcp run files. |
+| `src/compare.ts` | Writes `logs/results.md`: one row per eval file. |
 | `src/env.ts` | `.env` loading (lazy), `requireKey()`, `keyValues()`. |
 | `src/secrets.ts`, `src/secrets.test.ts` | `sanitize()`, `redactText()`, `safeJson()`, `safeLog()`, and their tests. |
 | `src/cli.ts` | `runMain()`: start a script, log errors without secrets. |
 | `data/groundtruth.json` | Ground truth. |
 | `data/runs/`, `data/evals/` | Run files and evaluation reports. |
+| `logs/` | `mcp-trials.md` (path 3), `api-friction.md` and `api-summary.md` (path 2), `results.md` (generated). |
 
 `scrape()` runs URLs one at a time, at most one per second, so per-URL timings are comparable.
 It validates each product against `ProductSchema`; items that fail go to `invalid` with the Zod
@@ -125,7 +137,7 @@ Run files: `data/runs/<provider>-<path>-<timestamp>.json`, `path` = `api` | `mcp
 - Prices and stock change. Rebuild the ground truth close to each provider run.
   `evaluate` prints the ground-truth age at run start.
 
-## Evaluation (skeleton)
+## Evaluation
 
 - Products are matched by normalised URL (host + path, lower case, no `www`, no query or hash,
   trailing slash). So `url` accuracy is the same as coverage.
@@ -134,10 +146,13 @@ Run files: `data/runs/<provider>-<path>-<timestamp>.json`, `path` = `api` | `mcp
 - Scope: a run of product pages only is scored on the products it requested (so `--limit` runs
   are not penalised for the rest). Listing runs and mcp output are scored on all 69.
   `--listing-page N` scores only the products on listing page N (from `listing` in the ground
-  truth) and writes `<file>.listing-page-N.eval.json`.
+  truth) and writes `<file>.listing-page-N.eval.json`. If the run fetched that page's URL,
+  timing and usage count only that URL.
 - `extra` = products not in the category. `outOfScope` = products in the category but outside the
   scope (another listing page, related products). Neither is scored.
 - Fields are compared exactly after light normalisation. Price tolerance is 0.005.
-- Price mismatches get a hint when the run took the top of a range or the price before sale.
-- Open TODOs in `src/evaluate.ts`: title rules (case, dashes, truncation), whether the top of a
-  price range counts as correct, and title-based matching when a provider gives no URL.
+- Each field is `correct`, `wrong` or `missing`. A `null` from the run where the ground truth
+  has a value is `missing` (not returned), not `wrong`. Accuracy = correct / products in scope.
+- Decisions (closed TODOs): titles must be exact after `normalizeTitle()` (case, dash variants
+  and truncation are wrong); only the lowest price of a range is correct (the top of a range
+  and the price before sale are wrong, with a hint); no fallback to title matching.

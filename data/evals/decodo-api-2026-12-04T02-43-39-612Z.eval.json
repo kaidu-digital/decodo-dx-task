@@ -1,0 +1,77 @@
+{
+  "provider": "decodo",
+  "path": "api",
+  "runStartedAt": "2026-12-04T02:43:39.612Z",
+  "groundTruthFetchedAt": "2026-12-04T02:43:14.706Z",
+  "groundTruthAgeHours": 0,
+  "scope": "whole category (69 products)",
+  "products": {
+    "expected": 69,
+    "matched": 69,
+    "missing": 0,
+    "extra": 0,
+    "outOfScope": 0,
+    "duplicates": 0,
+    "invalid": 0,
+    "allFieldsCorrect": 69,
+    "allFieldsAccuracy": 1
+  },
+  "fields": {
+    "title": {
+      "correct": 69,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "price": {
+      "correct": 69,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "currency": {
+      "correct": 69,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "availability": {
+      "correct": 69,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "url": {
+      "correct": 69,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    }
+  },
+  "urls": {
+    "total": 4,
+    "failed": 0,
+    "counted": [
+      "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+      "https://1dronas.lt/produkto-kategorija/orlaiviai/page/2/",
+      "https://1dronas.lt/produkto-kategorija/orlaiviai/page/3/",
+      "https://1dronas.lt/produkto-kategorija/orlaiviai/page/4/"
+    ]
+  },
+  "timingMs": {
+    "total": 11469,
+    "mean": 2864,
+    "p50": 1919,
+    "p95": 5631,
+    "max": 5631
+  },
+  "usage": {
+    "credits": null,
+    "costUsd": 0.004
+  },
+  "missing": [],
+  "extra": [],
+  "outOfScope": [],
+  "mismatches": [],
+  "missingFields": []
+}

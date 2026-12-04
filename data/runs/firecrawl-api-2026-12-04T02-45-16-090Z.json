@@ -1,0 +1,1712 @@
+{
+  "provider": "firecrawl",
+  "path": "api",
+  "startedAt": "2026-12-04T02:45:16.090Z",
+  "finishedAt": "2026-12-04T02:46:49.818Z",
+  "durationMs": 93726,
+  "products": [
+    {
+      "title": "Axisflying Cinema C35 V3 6S ELRS + GPS",
+      "price": 544.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/axisflying-cinema-c35-v3-elrs-gps/"
+    },
+    {
+      "title": "Axisflying REX 5 SE 6S Analog ELRS",
+      "price": 269.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/axisflying-rex-5-se-6s-analog-elrs/"
+    },
+    {
+      "title": "Axisflying VERTEX 5 X/DC 6S ELRS + GPS",
+      "price": 589.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/axisflying-vertex-5-x-dc-6s-elrs-gps/"
+    },
+    {
+      "title": "BETAFPV Air75 II Brushless Whoop Quadcopter",
+      "price": 127.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-air75-ii-brushless-whoop-quadcopter/"
+    },
+    {
+      "title": "BETAFPV Aquila20 Brushless Whoop Quadcopter",
+      "price": 134.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-aquila20-brushless-whoop-quadcopter/"
+    },
+    {
+      "title": "BETAFPV Meteor65 Pro II - FPV drono surinkimo rinkinys (Developer Kit)",
+      "price": 134.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-ii-fpv-drono-surinkimo-rinkinys-developer-kit/"
+    },
+    {
+      "title": "BETAFPV Meteor65 Pro II O4 Wide Brushless Whoop Quadcopter ELRS",
+      "price": 299.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-ii-o4-wide-brushless-whoop-quadcopter-elrs/"
+    },
+    {
+      "title": "BETAFPV Meteor75 Pro II - FPV drono surinkimo rinkinys (Developer Kit)",
+      "price": 134.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-meteor75-pro-ii-fpv-drono-surinkimo-rinkinys-developer-kit/"
+    },
+    {
+      "title": "BETAFPV Pavo Pico II O4 Brushless Whoop Quadcopter",
+      "price": 319.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-pavo-pico-ii-o4-brushless-whoop-quadcopter-dji-sbus/"
+    },
+    {
+      "title": "BETAFPV Pavo20 Pro II Brushless Whoop Quadcopter ELRS",
+      "price": 499.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-pavo20-pro-ii-brushless-whoop-quadcopter/"
+    },
+    {
+      "title": "CaddxFPV Gofilm 20 ELRS 2.4Ghz",
+      "price": 466.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/caddxfpv-gofilm-20-elrs-2-4ghz/"
+    },
+    {
+      "title": "CaddxFPV Protos Fly More Combo FPV rinkinys",
+      "price": 374.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/caddxfpv-protos-fpv-rinkinys/"
+    },
+    {
+      "title": "DeepSpace DINO 20 O4 3S Freestyle Drone ELRS + GPS",
+      "price": 494.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/deepspace-dino-20-o4-3s-freestyle-drone-elrs/"
+    },
+    {
+      "title": "DeepSpace ROC7 Long Range FPV Drone F722 60A ELRS + GPS",
+      "price": 779.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/deepspace-roc7-long-range-fpv-drone-f722-60a-elrs-gps/"
+    },
+    {
+      "title": "DeepSpace SEEKER3 DC 4S freestyle FPV Drone ELRS + GPS",
+      "price": 294.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/deepspace-seeker3-dc-4s-freestyle-fpv-drone/"
+    },
+    {
+      "title": "DeepSpace SEEKER35 DC/XL 6S freestyle FPV Drone ELRS + GPS",
+      "price": 325.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/deepspace-seeker35-dc-xl-6s-freestyle-fpv-drone-elrs-gps/"
+    },
+    {
+      "title": "DeepSpace SEEKER5 DC/XL 6S freestyle FPV Drone ELRS + GPS",
+      "price": 669.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/deepspace-seeker5-dc-xl-6s-freestyle-fpv-drone-elrs-gps/"
+    },
+    {
+      "title": "DeepSpace Stellar 25 4S O4 Drone Quadcopter ELRS + GPS",
+      "price": 563.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/deepspace-stellar-25-4s-o4-drone-quadcopter-elrs-gps/"
+    },
+    {
+      "title": "Emax Tinyhawk Nanoscout Whoop ELRS",
+      "price": 134.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/emax-tinyhawk-nanoscout-whoop-elrs/"
+    },
+    {
+      "title": "Flybee 16 HD Walksnail 2S Ultralight FPV Drone",
+      "price": 291.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flybee-16-hd-walksnail-2s-ultralight-fpv-drone/"
+    },
+    {
+      "title": "Flywoo Explorer LR 4 V2 O4 PRO Sub250 Micro Long Range",
+      "price": 499.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-o4-pro-sub250-micro-long-range/"
+    },
+    {
+      "title": "Flywoo Explorer LR 4 V2 O4 Wide Sub250 Micro Long Range",
+      "price": 399.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-o4-wide-sub250-micro-long-range/"
+    },
+    {
+      "title": "Flywoo Explorer LR 4 V2 Sub250 PNP Micro Long Range Drone Kit",
+      "price": 219.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-sub250-micro-long-range-drone-kit/"
+    },
+    {
+      "title": "Flywoo Explorer LR 4 V2 Walksnail Sub250 Micro Long Range",
+      "price": 419.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-walksnail-sub250-micro-long-range/"
+    },
+    {
+      "title": "Flywoo Firefly 20PRO 4S DJI O4 Pro ELRS",
+      "price": 479.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly-20pro-4s-dji-o4-pro-elrs/"
+    },
+    {
+      "title": "Flywoo Firefly 20PRO 4S DJI O4 Wide ELRS",
+      "price": 344.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly-20pro-4s-dji-o4-wide-elrs-2/"
+    },
+    {
+      "title": "Flywoo Firefly 20PRO 4S PNP Drone Kit",
+      "price": 189.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly-20pro-4s-pnp-drone-kit/"
+    },
+    {
+      "title": "Flywoo Firefly 25MINI 3S DJI O4 Pro ELRS",
+      "price": 479.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-dji-o4-pro-elrs/"
+    },
+    {
+      "title": "Flywoo Firefly 25Mini 3S HDZero ELRS",
+      "price": 336.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-hdzero-elrs/"
+    },
+    {
+      "title": "Flywoo Firefly 25Mini 3S PNP Drone Kit",
+      "price": 189.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-pnp-drone-kit/"
+    },
+    {
+      "title": "Flywoo Firefly 25MINI 3S Walksnail Pro ELRS",
+      "price": 368.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-walksnail-pro-elrs/"
+    },
+    {
+      "title": "Flywoo Firefly16 1S Nano Baby V3 Analog Tiny Drone ELRS",
+      "price": 167.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-analog-tiny-drone-elrs/"
+    },
+    {
+      "title": "Flywoo Firefly16 1S Nano Baby V3 HDZero Tiny Drone ERLS",
+      "price": 279.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-hdzero-tiny-drone-erls/"
+    },
+    {
+      "title": "Flywoo Firefly16 1S Nano Baby V3 O4 Wide Tiny Drone ERLS",
+      "price": 299.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-o4-wide-tiny-drone-erls/"
+    },
+    {
+      "title": "Flywoo Firefly16 1S Nano Baby V3 O4 Wide Tiny Drone ERLS Updated Version",
+      "price": 319.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-o4-wide-tiny-drone-erls-2/"
+    },
+    {
+      "title": "Flywoo Firefly16 1S Nano Baby V3 PNP Drone Kit ELRS",
+      "price": 139.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-pnp-drone-kit/"
+    },
+    {
+      "title": "Flywoo Firefly18 1S Nano Baby V3 Analog Tiny Drone ELRS",
+      "price": 167.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-analog-tiny-drone-elrs/"
+    },
+    {
+      "title": "Flywoo Firefly18 1S Nano Baby V3 HDZero Tiny Drone ERLS",
+      "price": 279.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-hdzero-tiny-drone-erls/"
+    },
+    {
+      "title": "Flywoo Firefly18 1S Nano Baby V3 O4 Wide Tiny Drone ERLS",
+      "price": 304.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-o4-wide-tiny-drone-erls/"
+    },
+    {
+      "title": "Flywoo Firefly18 1S Nano Baby V3 O4 Wide Tiny Drone ERLS Updated Version",
+      "price": 319.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-o4-wide-tiny-drone-erls-updated-version/"
+    },
+    {
+      "title": "Flywoo Firefly18 1S Nano Baby V3 PNP Drone Kit ELRS",
+      "price": 139.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-pnp-drone-kit/"
+    },
+    {
+      "title": "Flywoo Flybee 16 HD O4 2S Ultralight FPV Drone ERLS",
+      "price": 284.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flybee-16-hd-o4-2s-ultralight-fpv-drone-erls/"
+    },
+    {
+      "title": "Flywoo Flybee 16 HDZero 2S Ultralight FPV Drone ERLS",
+      "price": 291.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flybee-16-hdzero-2s-ultralight-fpv-drone-erls/"
+    },
+    {
+      "title": "Flywoo Flylens 75 DJI O4 Wide 2S Whoop FPV Drone ELRS",
+      "price": 336.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flylens-75-dji-o4-wide-2s-whoop-fpv-drone-elrs/"
+    },
+    {
+      "title": "Flywoo Flylens 75 HD O4 2S PNP Drone Kit ELRS",
+      "price": 167.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-2s-drone-kit-elrs/"
+    },
+    {
+      "title": "Flywoo Flylens 75 HD O4 2S Whoop FPV Drone ELRS",
+      "price": 299.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-2s-whoop-fpv-drone-elrs/"
+    },
+    {
+      "title": "Flywoo Flylens 75 HD O4 PRO 2S PNP Drone Kit ELRS",
+      "price": 167.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-pro-2s-drone-kit/"
+    },
+    {
+      "title": "Flywoo Flylens 75 HD O4 PRO 2S Whoop FPV Drone ELRS",
+      "price": 459.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-pro-2s-whoop-fpv-drone-elrs/"
+    },
+    {
+      "title": "Flywoo Flylens 85 HD O4 PRO 2S LED V1.3 Whoop FPV Drone ELRS",
+      "price": 459.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flylens-85-hd-o4-pro-2s-led-v1-3-whoop-fpv-drone-elrs/"
+    },
+    {
+      "title": "Flywoo FlyLens 85 HDZero 2S ELRS V1.3 Drone",
+      "price": 295.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flylens-85-hdzero-2s-elrs-v1-3-drone/"
+    },
+    {
+      "title": "Flywoo FlyLens 85 rėmas",
+      "price": 26.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flylens-85-remas/"
+    },
+    {
+      "title": "Flywoo Flytimes 85 HD O4 PRO 2S Micro FPV Drone ELRS",
+      "price": 469.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flytimes-85-hd-o4-pro-2s-micro-fpv-drone-elrs/"
+    },
+    {
+      "title": "Flywoo Flytimes 85 HD O4 Wide 2S Micro FPV Drone ELRS",
+      "price": 323.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/flywoo-flytimes-85-hd-o4-wide-2s-micro-fpv-drone-elrs/"
+    },
+    {
+      "title": "Gemfan D75S PC 3-menčių propeleriai 1.5 mm T-mount",
+      "price": 3.29,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/gemfan-d75s-pc-3-menciu-propeleriai-1-5-mm-t-mount/"
+    },
+    {
+      "title": "GEPRC T-Cube18 1S Analog ELRS 2.4GHz",
+      "price": 165.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/geprc-t-cube18-1s-analog-elrs-2-4ghz/"
+    },
+    {
+      "title": "GEPRC Tern-LR40 4S Analog Long Range",
+      "price": 232.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/geprc-tern-lr40-4s-analog-long-range/"
+    },
+    {
+      "title": "Holybro S500 V2 Development Kit",
+      "price": 626.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/holybro-s500-v2-development-kit/"
+    },
+    {
+      "title": "iFlight Mach R5 Ultra Trainer 6S Analog ELRS 2.4GHz",
+      "price": 329.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/iflight-mach-r5-ultra-trainer-6s-analog-elrs-2-4ghz/"
+    },
+    {
+      "title": "iFlight Mach R5 Ultra Trainer 6S HDZero ELRS 2.4GHz",
+      "price": 499.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/iflight-mach-r5-ultra-trainer-6s-hdzero-elrs-24ghz/"
+    },
+    {
+      "title": "iFlight Nazgul Evoque F5D V2 6S Analog ELRS 2.4GHz",
+      "price": 379.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/iflight-nazgul-evoque-f5d-v2-6s-analog-elrs-2-4ghz/"
+    },
+    {
+      "title": "NewBeeDrone Hummingbird Whoop RaceSpec V2 ELRS",
+      "price": 134.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/newbeedrone-hummingbird-whoop-racespec-v2-bnf/"
+    },
+    {
+      "title": "BETAFPV Aquila16 Quadcopter ELRS 2.4G",
+      "price": 149.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-aquila16-dronas-elrs-2-4g/"
+    },
+    {
+      "title": "BETAFPV Meteor65 Pro O4 Brushless Whoop Quadcopter ELRS",
+      "price": 99.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-o4-brushless-whoop-quadcopter-elrs/"
+    },
+    {
+      "title": "BETAFPV Pavo Femto Brushless Whoop Quadcopter ELRS",
+      "price": 139.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/betafpv-pavo-femto-brushless-whoop-quadcopter/"
+    },
+    {
+      "title": "Emax EZ Pilot Pro RTF kit",
+      "price": 279.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/emax-ez-pilot-pro-rtf-kit/"
+    },
+    {
+      "title": "Emax Tinyhawk III Freestyle Plus ELRS",
+      "price": 174.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/emax-tinyhawk-iii-plus-analog/"
+    },
+    {
+      "title": "Emax Tinyhawk III Plus Freestyle RTF KIT",
+      "price": 529.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/emax-tinyhawk-iii-plus-freestyle-rtf-kit-hd-zero-analog/"
+    },
+    {
+      "title": "GEPRC DoMain3.6 6S Analog Freestyle ELRS 2.4GHz + GPS",
+      "price": 349.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/geprc-domain3-6-analog-freestyle/"
+    },
+    {
+      "title": "iFlight Nazgul XL5 ECO V1.1 6S Analog ELRS 2.4GHz",
+      "price": 304.99,
+      "currency": "EUR",
+      "availability": "in_stock",
+      "url": "https://1dronas.lt/produktas/iflight-nazgul-xl5-eco-v1-1-6s-elrs-2-4ghz-analog/"
+    }
+  ],
+  "usage": {
+    "credits": 20,
+    "costUsd": null
+  },
+  "perUrl": [
+    {
+      "url": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+      "startedAt": "2026-12-04T02:45:16.091Z",
+      "durationMs": 22510,
+      "ok": true,
+      "error": null,
+      "products": [
+        {
+          "title": "Axisflying Cinema C35 V3 6S ELRS + GPS",
+          "price": 544.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/axisflying-cinema-c35-v3-elrs-gps/"
+        },
+        {
+          "title": "Axisflying REX 5 SE 6S Analog ELRS",
+          "price": 269.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/axisflying-rex-5-se-6s-analog-elrs/"
+        },
+        {
+          "title": "Axisflying VERTEX 5 X/DC 6S ELRS + GPS",
+          "price": 589.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/axisflying-vertex-5-x-dc-6s-elrs-gps/"
+        },
+        {
+          "title": "BETAFPV Air75 II Brushless Whoop Quadcopter",
+          "price": 127.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-air75-ii-brushless-whoop-quadcopter/"
+        },
+        {
+          "title": "BETAFPV Aquila20 Brushless Whoop Quadcopter",
+          "price": 134.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-aquila20-brushless-whoop-quadcopter/"
+        },
+        {
+          "title": "BETAFPV Meteor65 Pro II - FPV drono surinkimo rinkinys (Developer Kit)",
+          "price": 134.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-ii-fpv-drono-surinkimo-rinkinys-developer-kit/"
+        },
+        {
+          "title": "BETAFPV Meteor65 Pro II O4 Wide Brushless Whoop Quadcopter ELRS",
+          "price": 299.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-ii-o4-wide-brushless-whoop-quadcopter-elrs/"
+        },
+        {
+          "title": "BETAFPV Meteor75 Pro II - FPV drono surinkimo rinkinys (Developer Kit)",
+          "price": 134.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-meteor75-pro-ii-fpv-drono-surinkimo-rinkinys-developer-kit/"
+        },
+        {
+          "title": "BETAFPV Pavo Pico II O4 Brushless Whoop Quadcopter",
+          "price": 319.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-pavo-pico-ii-o4-brushless-whoop-quadcopter-dji-sbus/"
+        },
+        {
+          "title": "BETAFPV Pavo20 Pro II Brushless Whoop Quadcopter ELRS",
+          "price": 499.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-pavo20-pro-ii-brushless-whoop-quadcopter/"
+        },
+        {
+          "title": "CaddxFPV Gofilm 20 ELRS 2.4Ghz",
+          "price": 466.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/caddxfpv-gofilm-20-elrs-2-4ghz/"
+        },
+        {
+          "title": "CaddxFPV Protos Fly More Combo FPV rinkinys",
+          "price": 374.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/caddxfpv-protos-fpv-rinkinys/"
+        },
+        {
+          "title": "DeepSpace DINO 20 O4 3S Freestyle Drone ELRS + GPS",
+          "price": 494.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/deepspace-dino-20-o4-3s-freestyle-drone-elrs/"
+        },
+        {
+          "title": "DeepSpace ROC7 Long Range FPV Drone F722 60A ELRS + GPS",
+          "price": 779.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/deepspace-roc7-long-range-fpv-drone-f722-60a-elrs-gps/"
+        },
+        {
+          "title": "DeepSpace SEEKER3 DC 4S freestyle FPV Drone ELRS + GPS",
+          "price": 294.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/deepspace-seeker3-dc-4s-freestyle-fpv-drone/"
+        },
+        {
+          "title": "DeepSpace SEEKER35 DC/XL 6S freestyle FPV Drone ELRS + GPS",
+          "price": 325.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/deepspace-seeker35-dc-xl-6s-freestyle-fpv-drone-elrs-gps/"
+        },
+        {
+          "title": "DeepSpace SEEKER5 DC/XL 6S freestyle FPV Drone ELRS + GPS",
+          "price": 669.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/deepspace-seeker5-dc-xl-6s-freestyle-fpv-drone-elrs-gps/"
+        },
+        {
+          "title": "DeepSpace Stellar 25 4S O4 Drone Quadcopter ELRS + GPS",
+          "price": 563.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/deepspace-stellar-25-4s-o4-drone-quadcopter-elrs-gps/"
+        },
+        {
+          "title": "Emax Tinyhawk Nanoscout Whoop ELRS",
+          "price": 134.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/emax-tinyhawk-nanoscout-whoop-elrs/"
+        },
+        {
+          "title": "Flybee 16 HD Walksnail 2S Ultralight FPV Drone",
+          "price": 291.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flybee-16-hd-walksnail-2s-ultralight-fpv-drone/"
+        }
+      ],
+      "invalid": [],
+      "usage": {
+        "credits": 5,
+        "costUsd": null
+      },
+      "raw": {
+        "success": true,
+        "data": {
+          "metadata": {
+            "og:site_name": "1dronas.lt",
+            "og:title": "Orlaiviai - 1dronas.lt",
+            "ogTitle": "Orlaiviai - 1dronas.lt",
+            "theme-color": "#0a0a0a",
+            "viewport": "width=device-width, initial-scale=1",
+            "og:type": "article",
+            "og:image": "https://1dronas.lt/wp-content/uploads/2026/03/logo-main.png",
+            "og:image:alt": "1dronas.lt",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "twitter:card": "summary_large_image",
+            "apple-mobile-web-app-capable": "yes",
+            "msapplication-TileImage": "https://1dronas.lt/wp-content/uploads/2026/03/cropped-Untitled-design-43-300x300.png",
+            "title": "Orlaiviai - 1dronas.lt",
+            "ogImage": "https://1dronas.lt/wp-content/uploads/2026/03/logo-main.png",
+            "ogUrl": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "language": "lt-LT",
+            "ogLocale": "lt_LT",
+            "og:locale": "lt_LT",
+            "msapplication-navbutton-color": "#0a0a0a",
+            "apple-mobile-web-app-status-bar-style": "#0a0a0a",
+            "ogSiteName": "1dronas.lt",
+            "generator": [
+              "WordPress 7.1.5",
+              "WooCommerce 11.3.1"
+            ],
+            "og:url": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "favicon": "https://1dronas.lt/wp-content/uploads/2026/03/cropped-Untitled-design-43-100x100.png",
+            "scrapeId": "01a23ef1-1425-716e-9750-b5a52bca663c",
+            "sourceURL": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "url": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "statusCode": 200,
+            "contentType": "text/html; charset=UTF-8",
+            "timezone": "America/New_York",
+            "proxyUsed": "basic",
+            "indexId": "f92f84a8-2555-4125-9009-e891b3b1767f",
+            "creditsUsed": 5,
+            "concurrencyLimited": false
+          },
+          "json": {
+            "products": [
+              {
+                "title": "Axisflying Cinema C35 V3 6S ELRS + GPS",
+                "price": 544.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/axisflying-cinema-c35-v3-elrs-gps/"
+              },
+              {
+                "title": "Axisflying REX 5 SE 6S Analog ELRS",
+                "price": 269.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/axisflying-rex-5-se-6s-analog-elrs/"
+              },
+              {
+                "title": "Axisflying VERTEX 5 X/DC 6S ELRS + GPS",
+                "price": 589.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/axisflying-vertex-5-x-dc-6s-elrs-gps/"
+              },
+              {
+                "title": "BETAFPV Air75 II Brushless Whoop Quadcopter",
+                "price": 127.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-air75-ii-brushless-whoop-quadcopter/"
+              },
+              {
+                "title": "BETAFPV Aquila20 Brushless Whoop Quadcopter",
+                "price": 134.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-aquila20-brushless-whoop-quadcopter/"
+              },
+              {
+                "title": "BETAFPV Meteor65 Pro II - FPV drono surinkimo rinkinys (Developer Kit)",
+                "price": 134.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-ii-fpv-drono-surinkimo-rinkinys-developer-kit/"
+              },
+              {
+                "title": "BETAFPV Meteor65 Pro II O4 Wide Brushless Whoop Quadcopter ELRS",
+                "price": 299.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-ii-o4-wide-brushless-whoop-quadcopter-elrs/"
+              },
+              {
+                "title": "BETAFPV Meteor75 Pro II - FPV drono surinkimo rinkinys (Developer Kit)",
+                "price": 134.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-meteor75-pro-ii-fpv-drono-surinkimo-rinkinys-developer-kit/"
+              },
+              {
+                "title": "BETAFPV Pavo Pico II O4 Brushless Whoop Quadcopter",
+                "price": 319.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-pavo-pico-ii-o4-brushless-whoop-quadcopter-dji-sbus/"
+              },
+              {
+                "title": "BETAFPV Pavo20 Pro II Brushless Whoop Quadcopter ELRS",
+                "price": 499.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-pavo20-pro-ii-brushless-whoop-quadcopter/"
+              },
+              {
+                "title": "CaddxFPV Gofilm 20 ELRS 2.4Ghz",
+                "price": 466.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/caddxfpv-gofilm-20-elrs-2-4ghz/"
+              },
+              {
+                "title": "CaddxFPV Protos Fly More Combo FPV rinkinys",
+                "price": 374.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/caddxfpv-protos-fpv-rinkinys/"
+              },
+              {
+                "title": "DeepSpace DINO 20 O4 3S Freestyle Drone ELRS + GPS",
+                "price": 494.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/deepspace-dino-20-o4-3s-freestyle-drone-elrs/"
+              },
+              {
+                "title": "DeepSpace ROC7 Long Range FPV Drone F722 60A ELRS + GPS",
+                "price": 779.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/deepspace-roc7-long-range-fpv-drone-f722-60a-elrs-gps/"
+              },
+              {
+                "title": "DeepSpace SEEKER3 DC 4S freestyle FPV Drone ELRS + GPS",
+                "price": 294.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/deepspace-seeker3-dc-4s-freestyle-fpv-drone/"
+              },
+              {
+                "title": "DeepSpace SEEKER35 DC/XL 6S freestyle FPV Drone ELRS + GPS",
+                "price": 325.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/deepspace-seeker35-dc-xl-6s-freestyle-fpv-drone-elrs-gps/"
+              },
+              {
+                "title": "DeepSpace SEEKER5 DC/XL 6S freestyle FPV Drone ELRS + GPS",
+                "price": 669.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/deepspace-seeker5-dc-xl-6s-freestyle-fpv-drone-elrs-gps/"
+              },
+              {
+                "title": "DeepSpace Stellar 25 4S O4 Drone Quadcopter ELRS + GPS",
+                "price": 563.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/deepspace-stellar-25-4s-o4-drone-quadcopter-elrs-gps/"
+              },
+              {
+                "title": "Emax Tinyhawk Nanoscout Whoop ELRS",
+                "price": 134.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/emax-tinyhawk-nanoscout-whoop-elrs/"
+              },
+              {
+                "title": "Flybee 16 HD Walksnail 2S Ultralight FPV Drone",
+                "price": 291.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flybee-16-hd-walksnail-2s-ultralight-fpv-drone/"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "url": "https://1dronas.lt/produkto-kategorija/orlaiviai/page/2/",
+      "startedAt": "2026-12-04T02:45:38.610Z",
+      "durationMs": 29688,
+      "ok": true,
+      "error": null,
+      "products": [
+        {
+          "title": "Flywoo Explorer LR 4 V2 O4 PRO Sub250 Micro Long Range",
+          "price": 499.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-o4-pro-sub250-micro-long-range/"
+        },
+        {
+          "title": "Flywoo Explorer LR 4 V2 O4 Wide Sub250 Micro Long Range",
+          "price": 399.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-o4-wide-sub250-micro-long-range/"
+        },
+        {
+          "title": "Flywoo Explorer LR 4 V2 Sub250 PNP Micro Long Range Drone Kit",
+          "price": 219.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-sub250-micro-long-range-drone-kit/"
+        },
+        {
+          "title": "Flywoo Explorer LR 4 V2 Walksnail Sub250 Micro Long Range",
+          "price": 419.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-walksnail-sub250-micro-long-range/"
+        },
+        {
+          "title": "Flywoo Firefly 20PRO 4S DJI O4 Pro ELRS",
+          "price": 479.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly-20pro-4s-dji-o4-pro-elrs/"
+        },
+        {
+          "title": "Flywoo Firefly 20PRO 4S DJI O4 Wide ELRS",
+          "price": 344.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly-20pro-4s-dji-o4-wide-elrs-2/"
+        },
+        {
+          "title": "Flywoo Firefly 20PRO 4S PNP Drone Kit",
+          "price": 189.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly-20pro-4s-pnp-drone-kit/"
+        },
+        {
+          "title": "Flywoo Firefly 25MINI 3S DJI O4 Pro ELRS",
+          "price": 479.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-dji-o4-pro-elrs/"
+        },
+        {
+          "title": "Flywoo Firefly 25Mini 3S HDZero ELRS",
+          "price": 336.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-hdzero-elrs/"
+        },
+        {
+          "title": "Flywoo Firefly 25Mini 3S PNP Drone Kit",
+          "price": 189.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-pnp-drone-kit/"
+        },
+        {
+          "title": "Flywoo Firefly 25MINI 3S Walksnail Pro ELRS",
+          "price": 368.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-walksnail-pro-elrs/"
+        },
+        {
+          "title": "Flywoo Firefly16 1S Nano Baby V3 Analog Tiny Drone ELRS",
+          "price": 167.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-analog-tiny-drone-elrs/"
+        },
+        {
+          "title": "Flywoo Firefly16 1S Nano Baby V3 HDZero Tiny Drone ERLS",
+          "price": 279.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-hdzero-tiny-drone-erls/"
+        },
+        {
+          "title": "Flywoo Firefly16 1S Nano Baby V3 O4 Wide Tiny Drone ERLS",
+          "price": 299.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-o4-wide-tiny-drone-erls/"
+        },
+        {
+          "title": "Flywoo Firefly16 1S Nano Baby V3 O4 Wide Tiny Drone ERLS Updated Version",
+          "price": 319.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-o4-wide-tiny-drone-erls-2/"
+        },
+        {
+          "title": "Flywoo Firefly16 1S Nano Baby V3 PNP Drone Kit ELRS",
+          "price": 139.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-pnp-drone-kit/"
+        },
+        {
+          "title": "Flywoo Firefly18 1S Nano Baby V3 Analog Tiny Drone ELRS",
+          "price": 167.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-analog-tiny-drone-elrs/"
+        },
+        {
+          "title": "Flywoo Firefly18 1S Nano Baby V3 HDZero Tiny Drone ERLS",
+          "price": 279.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-hdzero-tiny-drone-erls/"
+        },
+        {
+          "title": "Flywoo Firefly18 1S Nano Baby V3 O4 Wide Tiny Drone ERLS",
+          "price": 304.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-o4-wide-tiny-drone-erls/"
+        },
+        {
+          "title": "Flywoo Firefly18 1S Nano Baby V3 O4 Wide Tiny Drone ERLS Updated Version",
+          "price": 319.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-o4-wide-tiny-drone-erls-updated-version/"
+        }
+      ],
+      "invalid": [],
+      "usage": {
+        "credits": 5,
+        "costUsd": null
+      },
+      "raw": {
+        "success": true,
+        "data": {
+          "metadata": {
+            "og:image": "https://1dronas.lt/wp-content/uploads/2026/03/logo-main.png",
+            "ogTitle": "Orlaiviai - Page 2 of 4 - 1dronas.lt",
+            "title": "Orlaiviai - Page 2 of 4 - 1dronas.lt",
+            "msapplication-TileImage": "https://1dronas.lt/wp-content/uploads/2026/03/cropped-Untitled-design-43-300x300.png",
+            "og:type": "article",
+            "ogSiteName": "1dronas.lt",
+            "ogLocale": "lt_LT",
+            "og:locale": "lt_LT",
+            "ogUrl": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "theme-color": "#0a0a0a",
+            "twitter:card": "summary_large_image",
+            "og:url": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "apple-mobile-web-app-capable": "yes",
+            "apple-mobile-web-app-status-bar-style": "#0a0a0a",
+            "viewport": "width=device-width, initial-scale=1",
+            "language": "lt-LT",
+            "og:image:alt": "1dronas.lt",
+            "ogImage": "https://1dronas.lt/wp-content/uploads/2026/03/logo-main.png",
+            "generator": [
+              "WordPress 7.1.5",
+              "WooCommerce 11.3.1"
+            ],
+            "msapplication-navbutton-color": "#0a0a0a",
+            "og:site_name": "1dronas.lt",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "og:title": "Orlaiviai - Page 2 of 4 - 1dronas.lt",
+            "favicon": "https://1dronas.lt/wp-content/uploads/2026/03/cropped-Untitled-design-43-100x100.png",
+            "scrapeId": "01a23ef1-6bda-73fb-89a9-b6e027b3e88c",
+            "sourceURL": "https://1dronas.lt/produkto-kategorija/orlaiviai/page/2/",
+            "url": "https://1dronas.lt/produkto-kategorija/orlaiviai/page/2/",
+            "statusCode": 200,
+            "contentType": "text/html; charset=UTF-8",
+            "timezone": "America/New_York",
+            "proxyUsed": "basic",
+            "indexId": "54a2d3bb-068b-475c-ba03-6dd474f301d3",
+            "creditsUsed": 5,
+            "concurrencyLimited": false
+          },
+          "json": {
+            "products": [
+              {
+                "title": "Flywoo Explorer LR 4 V2 O4 PRO Sub250 Micro Long Range",
+                "price": 499.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-o4-pro-sub250-micro-long-range/"
+              },
+              {
+                "title": "Flywoo Explorer LR 4 V2 O4 Wide Sub250 Micro Long Range",
+                "price": 399.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-o4-wide-sub250-micro-long-range/"
+              },
+              {
+                "title": "Flywoo Explorer LR 4 V2 Sub250 PNP Micro Long Range Drone Kit",
+                "price": 219.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-sub250-micro-long-range-drone-kit/"
+              },
+              {
+                "title": "Flywoo Explorer LR 4 V2 Walksnail Sub250 Micro Long Range",
+                "price": 419.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-explorer-lr-4-v2-walksnail-sub250-micro-long-range/"
+              },
+              {
+                "title": "Flywoo Firefly 20PRO 4S DJI O4 Pro ELRS",
+                "price": 479.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly-20pro-4s-dji-o4-pro-elrs/"
+              },
+              {
+                "title": "Flywoo Firefly 20PRO 4S DJI O4 Wide ELRS",
+                "price": 344.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly-20pro-4s-dji-o4-wide-elrs-2/"
+              },
+              {
+                "title": "Flywoo Firefly 20PRO 4S PNP Drone Kit",
+                "price": 189.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly-20pro-4s-pnp-drone-kit/"
+              },
+              {
+                "title": "Flywoo Firefly 25MINI 3S DJI O4 Pro ELRS",
+                "price": 479.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-dji-o4-pro-elrs/"
+              },
+              {
+                "title": "Flywoo Firefly 25Mini 3S HDZero ELRS",
+                "price": 336.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-hdzero-elrs/"
+              },
+              {
+                "title": "Flywoo Firefly 25Mini 3S PNP Drone Kit",
+                "price": 189.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-pnp-drone-kit/"
+              },
+              {
+                "title": "Flywoo Firefly 25MINI 3S Walksnail Pro ELRS",
+                "price": 368.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly-25mini-3s-walksnail-pro-elrs/"
+              },
+              {
+                "title": "Flywoo Firefly16 1S Nano Baby V3 Analog Tiny Drone ELRS",
+                "price": 167.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-analog-tiny-drone-elrs/"
+              },
+              {
+                "title": "Flywoo Firefly16 1S Nano Baby V3 HDZero Tiny Drone ERLS",
+                "price": 279.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-hdzero-tiny-drone-erls/"
+              },
+              {
+                "title": "Flywoo Firefly16 1S Nano Baby V3 O4 Wide Tiny Drone ERLS",
+                "price": 299.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-o4-wide-tiny-drone-erls/"
+              },
+              {
+                "title": "Flywoo Firefly16 1S Nano Baby V3 O4 Wide Tiny Drone ERLS Updated Version",
+                "price": 319.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-o4-wide-tiny-drone-erls-2/"
+              },
+              {
+                "title": "Flywoo Firefly16 1S Nano Baby V3 PNP Drone Kit ELRS",
+                "price": 139.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly16-1s-nano-baby-v3-pnp-drone-kit/"
+              },
+              {
+                "title": "Flywoo Firefly18 1S Nano Baby V3 Analog Tiny Drone ELRS",
+                "price": 167.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-analog-tiny-drone-elrs/"
+              },
+              {
+                "title": "Flywoo Firefly18 1S Nano Baby V3 HDZero Tiny Drone ERLS",
+                "price": 279.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-hdzero-tiny-drone-erls/"
+              },
+              {
+                "title": "Flywoo Firefly18 1S Nano Baby V3 O4 Wide Tiny Drone ERLS",
+                "price": 304.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-o4-wide-tiny-drone-erls/"
+              },
+              {
+                "title": "Flywoo Firefly18 1S Nano Baby V3 O4 Wide Tiny Drone ERLS Updated Version",
+                "price": 319.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-o4-wide-tiny-drone-erls-updated-version/"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "url": "https://1dronas.lt/produkto-kategorija/orlaiviai/page/3/",
+      "startedAt": "2026-12-04T02:46:08.313Z",
+      "durationMs": 26707,
+      "ok": true,
+      "error": null,
+      "products": [
+        {
+          "title": "Flywoo Firefly18 1S Nano Baby V3 PNP Drone Kit ELRS",
+          "price": 139.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-pnp-drone-kit/"
+        },
+        {
+          "title": "Flywoo Flybee 16 HD O4 2S Ultralight FPV Drone ERLS",
+          "price": 284.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flybee-16-hd-o4-2s-ultralight-fpv-drone-erls/"
+        },
+        {
+          "title": "Flywoo Flybee 16 HDZero 2S Ultralight FPV Drone ERLS",
+          "price": 291.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flybee-16-hdzero-2s-ultralight-fpv-drone-erls/"
+        },
+        {
+          "title": "Flywoo Flylens 75 DJI O4 Wide 2S Whoop FPV Drone ELRS",
+          "price": 336.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flylens-75-dji-o4-wide-2s-whoop-fpv-drone-elrs/"
+        },
+        {
+          "title": "Flywoo Flylens 75 HD O4 2S PNP Drone Kit ELRS",
+          "price": 167.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-2s-drone-kit-elrs/"
+        },
+        {
+          "title": "Flywoo Flylens 75 HD O4 2S Whoop FPV Drone ELRS",
+          "price": 299.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-2s-whoop-fpv-drone-elrs/"
+        },
+        {
+          "title": "Flywoo Flylens 75 HD O4 PRO 2S PNP Drone Kit ELRS",
+          "price": 167.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-pro-2s-drone-kit/"
+        },
+        {
+          "title": "Flywoo Flylens 75 HD O4 PRO 2S Whoop FPV Drone ELRS",
+          "price": 459.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-pro-2s-whoop-fpv-drone-elrs/"
+        },
+        {
+          "title": "Flywoo Flylens 85 HD O4 PRO 2S LED V1.3 Whoop FPV Drone ELRS",
+          "price": 459.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flylens-85-hd-o4-pro-2s-led-v1-3-whoop-fpv-drone-elrs/"
+        },
+        {
+          "title": "Flywoo FlyLens 85 HDZero 2S ELRS V1.3 Drone",
+          "price": 295.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flylens-85-hdzero-2s-elrs-v1-3-drone/"
+        },
+        {
+          "title": "Flywoo FlyLens 85 rėmas",
+          "price": 26.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flylens-85-remas/"
+        },
+        {
+          "title": "Flywoo Flytimes 85 HD O4 PRO 2S Micro FPV Drone ELRS",
+          "price": 469.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flytimes-85-hd-o4-pro-2s-micro-fpv-drone-elrs/"
+        },
+        {
+          "title": "Flywoo Flytimes 85 HD O4 Wide 2S Micro FPV Drone ELRS",
+          "price": 323.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/flywoo-flytimes-85-hd-o4-wide-2s-micro-fpv-drone-elrs/"
+        },
+        {
+          "title": "Gemfan D75S PC 3-menčių propeleriai 1.5 mm T-mount",
+          "price": 3.29,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/gemfan-d75s-pc-3-menciu-propeleriai-1-5-mm-t-mount/"
+        },
+        {
+          "title": "GEPRC T-Cube18 1S Analog ELRS 2.4GHz",
+          "price": 165.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/geprc-t-cube18-1s-analog-elrs-2-4ghz/"
+        },
+        {
+          "title": "GEPRC Tern-LR40 4S Analog Long Range",
+          "price": 232.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/geprc-tern-lr40-4s-analog-long-range/"
+        },
+        {
+          "title": "Holybro S500 V2 Development Kit",
+          "price": 626.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/holybro-s500-v2-development-kit/"
+        },
+        {
+          "title": "iFlight Mach R5 Ultra Trainer 6S Analog ELRS 2.4GHz",
+          "price": 329.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/iflight-mach-r5-ultra-trainer-6s-analog-elrs-2-4ghz/"
+        },
+        {
+          "title": "iFlight Mach R5 Ultra Trainer 6S HDZero ELRS 2.4GHz",
+          "price": 499.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/iflight-mach-r5-ultra-trainer-6s-hdzero-elrs-24ghz/"
+        },
+        {
+          "title": "iFlight Nazgul Evoque F5D V2 6S Analog ELRS 2.4GHz",
+          "price": 379.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/iflight-nazgul-evoque-f5d-v2-6s-analog-elrs-2-4ghz/"
+        }
+      ],
+      "invalid": [],
+      "usage": {
+        "credits": 5,
+        "costUsd": null
+      },
+      "raw": {
+        "success": true,
+        "data": {
+          "metadata": {
+            "theme-color": "#0a0a0a",
+            "title": "Orlaiviai - Page 3 of 4 - 1dronas.lt",
+            "ogTitle": "Orlaiviai - Page 3 of 4 - 1dronas.lt",
+            "og:site_name": "1dronas.lt",
+            "twitter:card": "summary_large_image",
+            "apple-mobile-web-app-capable": "yes",
+            "og:locale": "lt_LT",
+            "apple-mobile-web-app-status-bar-style": "#0a0a0a",
+            "og:type": "article",
+            "language": "lt-LT",
+            "ogSiteName": "1dronas.lt",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "generator": [
+              "WordPress 7.1.5",
+              "WooCommerce 11.3.1"
+            ],
+            "ogUrl": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "viewport": "width=device-width, initial-scale=1",
+            "og:image": "https://1dronas.lt/wp-content/uploads/2026/03/logo-main.png",
+            "ogLocale": "lt_LT",
+            "og:image:alt": "1dronas.lt",
+            "msapplication-TileImage": "https://1dronas.lt/wp-content/uploads/2026/03/cropped-Untitled-design-43-300x300.png",
+            "og:url": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "og:title": "Orlaiviai - Page 3 of 4 - 1dronas.lt",
+            "msapplication-navbutton-color": "#0a0a0a",
+            "ogImage": "https://1dronas.lt/wp-content/uploads/2026/03/logo-main.png",
+            "favicon": "https://1dronas.lt/wp-content/uploads/2026/03/cropped-Untitled-design-43-100x100.png",
+            "scrapeId": "01a23ef1-dfe8-743d-8883-f3e87f2b8094",
+            "sourceURL": "https://1dronas.lt/produkto-kategorija/orlaiviai/page/3/",
+            "url": "https://1dronas.lt/produkto-kategorija/orlaiviai/page/3/",
+            "statusCode": 200,
+            "contentType": "text/html; charset=UTF-8",
+            "timezone": "America/New_York",
+            "proxyUsed": "basic",
+            "indexId": "65ea2136-9b33-4f5a-a270-6d3e0a2d437e",
+            "creditsUsed": 5,
+            "concurrencyLimited": false
+          },
+          "json": {
+            "products": [
+              {
+                "title": "Flywoo Firefly18 1S Nano Baby V3 PNP Drone Kit ELRS",
+                "price": 139.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-firefly18-1s-nano-baby-v3-pnp-drone-kit/"
+              },
+              {
+                "title": "Flywoo Flybee 16 HD O4 2S Ultralight FPV Drone ERLS",
+                "price": 284.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flybee-16-hd-o4-2s-ultralight-fpv-drone-erls/"
+              },
+              {
+                "title": "Flywoo Flybee 16 HDZero 2S Ultralight FPV Drone ERLS",
+                "price": 291.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flybee-16-hdzero-2s-ultralight-fpv-drone-erls/"
+              },
+              {
+                "title": "Flywoo Flylens 75 DJI O4 Wide 2S Whoop FPV Drone ELRS",
+                "price": 336.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flylens-75-dji-o4-wide-2s-whoop-fpv-drone-elrs/"
+              },
+              {
+                "title": "Flywoo Flylens 75 HD O4 2S PNP Drone Kit ELRS",
+                "price": 167.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-2s-drone-kit-elrs/"
+              },
+              {
+                "title": "Flywoo Flylens 75 HD O4 2S Whoop FPV Drone ELRS",
+                "price": 299.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-2s-whoop-fpv-drone-elrs/"
+              },
+              {
+                "title": "Flywoo Flylens 75 HD O4 PRO 2S PNP Drone Kit ELRS",
+                "price": 167.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-pro-2s-drone-kit/"
+              },
+              {
+                "title": "Flywoo Flylens 75 HD O4 PRO 2S Whoop FPV Drone ELRS",
+                "price": 459.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flylens-75-hd-o4-pro-2s-whoop-fpv-drone-elrs/"
+              },
+              {
+                "title": "Flywoo Flylens 85 HD O4 PRO 2S LED V1.3 Whoop FPV Drone ELRS",
+                "price": 459.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flylens-85-hd-o4-pro-2s-led-v1-3-whoop-fpv-drone-elrs/"
+              },
+              {
+                "title": "Flywoo FlyLens 85 HDZero 2S ELRS V1.3 Drone",
+                "price": 295.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flylens-85-hdzero-2s-elrs-v1-3-drone/"
+              },
+              {
+                "title": "Flywoo FlyLens 85 rėmas",
+                "price": 26.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flylens-85-remas/"
+              },
+              {
+                "title": "Flywoo Flytimes 85 HD O4 PRO 2S Micro FPV Drone ELRS",
+                "price": 469.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flytimes-85-hd-o4-pro-2s-micro-fpv-drone-elrs/"
+              },
+              {
+                "title": "Flywoo Flytimes 85 HD O4 Wide 2S Micro FPV Drone ELRS",
+                "price": 323.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/flywoo-flytimes-85-hd-o4-wide-2s-micro-fpv-drone-elrs/"
+              },
+              {
+                "title": "Gemfan D75S PC 3-menčių propeleriai 1.5 mm T-mount",
+                "price": 3.29,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/gemfan-d75s-pc-3-menciu-propeleriai-1-5-mm-t-mount/"
+              },
+              {
+                "title": "GEPRC T-Cube18 1S Analog ELRS 2.4GHz",
+                "price": 165.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/geprc-t-cube18-1s-analog-elrs-2-4ghz/"
+              },
+              {
+                "title": "GEPRC Tern-LR40 4S Analog Long Range",
+                "price": 232.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/geprc-tern-lr40-4s-analog-long-range/"
+              },
+              {
+                "title": "Holybro S500 V2 Development Kit",
+                "price": 626.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/holybro-s500-v2-development-kit/"
+              },
+              {
+                "title": "iFlight Mach R5 Ultra Trainer 6S Analog ELRS 2.4GHz",
+                "price": 329.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/iflight-mach-r5-ultra-trainer-6s-analog-elrs-2-4ghz/"
+              },
+              {
+                "title": "iFlight Mach R5 Ultra Trainer 6S HDZero ELRS 2.4GHz",
+                "price": 499.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/iflight-mach-r5-ultra-trainer-6s-hdzero-elrs-24ghz/"
+              },
+              {
+                "title": "iFlight Nazgul Evoque F5D V2 6S Analog ELRS 2.4GHz",
+                "price": 379.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/iflight-nazgul-evoque-f5d-v2-6s-analog-elrs-2-4ghz/"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "url": "https://1dronas.lt/produkto-kategorija/orlaiviai/page/4/",
+      "startedAt": "2026-12-04T02:46:35.026Z",
+      "durationMs": 14783,
+      "ok": true,
+      "error": null,
+      "products": [
+        {
+          "title": "NewBeeDrone Hummingbird Whoop RaceSpec V2 ELRS",
+          "price": 134.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/newbeedrone-hummingbird-whoop-racespec-v2-bnf/"
+        },
+        {
+          "title": "BETAFPV Aquila16 Quadcopter ELRS 2.4G",
+          "price": 149.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-aquila16-dronas-elrs-2-4g/"
+        },
+        {
+          "title": "BETAFPV Meteor65 Pro O4 Brushless Whoop Quadcopter ELRS",
+          "price": 99.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-o4-brushless-whoop-quadcopter-elrs/"
+        },
+        {
+          "title": "BETAFPV Pavo Femto Brushless Whoop Quadcopter ELRS",
+          "price": 139.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/betafpv-pavo-femto-brushless-whoop-quadcopter/"
+        },
+        {
+          "title": "Emax EZ Pilot Pro RTF kit",
+          "price": 279.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/emax-ez-pilot-pro-rtf-kit/"
+        },
+        {
+          "title": "Emax Tinyhawk III Freestyle Plus ELRS",
+          "price": 174.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/emax-tinyhawk-iii-plus-analog/"
+        },
+        {
+          "title": "Emax Tinyhawk III Plus Freestyle RTF KIT",
+          "price": 529.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/emax-tinyhawk-iii-plus-freestyle-rtf-kit-hd-zero-analog/"
+        },
+        {
+          "title": "GEPRC DoMain3.6 6S Analog Freestyle ELRS 2.4GHz + GPS",
+          "price": 349.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/geprc-domain3-6-analog-freestyle/"
+        },
+        {
+          "title": "iFlight Nazgul XL5 ECO V1.1 6S Analog ELRS 2.4GHz",
+          "price": 304.99,
+          "currency": "EUR",
+          "availability": "in_stock",
+          "url": "https://1dronas.lt/produktas/iflight-nazgul-xl5-eco-v1-1-6s-elrs-2-4ghz-analog/"
+        }
+      ],
+      "invalid": [],
+      "usage": {
+        "credits": 5,
+        "costUsd": null
+      },
+      "raw": {
+        "success": true,
+        "data": {
+          "metadata": {
+            "title": "Orlaiviai - Page 4 of 4 - 1dronas.lt",
+            "viewport": "width=device-width, initial-scale=1",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "og:url": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "ogUrl": "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+            "og:locale": "lt_LT",
+            "og:site_name": "1dronas.lt",
+            "ogTitle": "Orlaiviai - Page 4 of 4 - 1dronas.lt",
+            "ogSiteName": "1dronas.lt",
+            "apple-mobile-web-app-capable": "yes",
+            "generator": [
+              "WordPress 7.1.5",
+              "WooCommerce 11.3.1"
+            ],
+            "theme-color": "#0a0a0a",
+            "msapplication-navbutton-color": "#0a0a0a",
+            "apple-mobile-web-app-status-bar-style": "#0a0a0a",
+            "og:image": "https://1dronas.lt/wp-content/uploads/2026/03/logo-main.png",
+            "og:type": "article",
+            "og:image:alt": "1dronas.lt",
+            "msapplication-TileImage": "https://1dronas.lt/wp-content/uploads/2026/03/cropped-Untitled-design-43-300x300.png",
+            "ogImage": "https://1dronas.lt/wp-content/uploads/2026/03/logo-main.png",
+            "og:title": "Orlaiviai - Page 4 of 4 - 1dronas.lt",
+            "language": "lt-LT",
+            "twitter:card": "summary_large_image",
+            "ogLocale": "lt_LT",
+            "favicon": "https://1dronas.lt/wp-content/uploads/2026/03/cropped-Untitled-design-43-100x100.png",
+            "scrapeId": "01a23ef2-483e-77b1-8295-2ff36ea2165b",
+            "sourceURL": "https://1dronas.lt/produkto-kategorija/orlaiviai/page/4/",
+            "url": "https://1dronas.lt/produkto-kategorija/orlaiviai/page/4/",
+            "statusCode": 200,
+            "contentType": "text/html; charset=UTF-8",
+            "timezone": "America/New_York",
+            "proxyUsed": "basic",
+            "indexId": "ac61b09a-008a-48fa-b79d-648e70d99e87",
+            "creditsUsed": 5,
+            "concurrencyLimited": false
+          },
+          "json": {
+            "products": [
+              {
+                "title": "NewBeeDrone Hummingbird Whoop RaceSpec V2 ELRS",
+                "price": 134.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/newbeedrone-hummingbird-whoop-racespec-v2-bnf/"
+              },
+              {
+                "title": "BETAFPV Aquila16 Quadcopter ELRS 2.4G",
+                "price": 149.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-aquila16-dronas-elrs-2-4g/"
+              },
+              {
+                "title": "BETAFPV Meteor65 Pro O4 Brushless Whoop Quadcopter ELRS",
+                "price": 99.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-o4-brushless-whoop-quadcopter-elrs/"
+              },
+              {
+                "title": "BETAFPV Pavo Femto Brushless Whoop Quadcopter ELRS",
+                "price": 139.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/betafpv-pavo-femto-brushless-whoop-quadcopter/"
+              },
+              {
+                "title": "Emax EZ Pilot Pro RTF kit",
+                "price": 279.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/emax-ez-pilot-pro-rtf-kit/"
+              },
+              {
+                "title": "Emax Tinyhawk III Freestyle Plus ELRS",
+                "price": 174.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/emax-tinyhawk-iii-plus-analog/"
+              },
+              {
+                "title": "Emax Tinyhawk III Plus Freestyle RTF KIT",
+                "price": 529.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/emax-tinyhawk-iii-plus-freestyle-rtf-kit-hd-zero-analog/"
+              },
+              {
+                "title": "GEPRC DoMain3.6 6S Analog Freestyle ELRS 2.4GHz + GPS",
+                "price": 349.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/geprc-domain3-6-analog-freestyle/"
+              },
+              {
+                "title": "iFlight Nazgul XL5 ECO V1.1 6S Analog ELRS 2.4GHz",
+                "price": 304.99,
+                "currency": "EUR",
+                "availability": "in_stock",
+                "url": "https://1dronas.lt/produktas/iflight-nazgul-xl5-eco-v1-1-6s-elrs-2-4ghz-analog/"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

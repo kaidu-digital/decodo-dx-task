@@ -15,8 +15,15 @@
  *   { "products": [...] }. Provider and path come from the file name. Timing and usage
  *   are not in the file; take them from the session transcript.
  *
- * Skeleton: products are matched by normalised URL, fields are compared exactly after
- * light normalisation. Open decisions are marked TODO.
+ * Decisions:
+ * - Products are matched by normalised URL only. There is no fallback to title matching:
+ *   a product with no URL or a wrong URL is missing, and its record counts as extra.
+ * - Titles must be exact after normalizeTitle() (HTML entities decoded, NFC, whitespace
+ *   collapsed). Case, dash variants and truncated titles are wrong.
+ * - Price: only the current price is correct, and for a range only the lowest price.
+ *   The top of a range and the price before sale are wrong (the report gives a hint).
+ * - A null from the run where the ground truth has a value counts as "missing" for that
+ *   field (the provider did not return it), not as "wrong".
  */
 import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -119,54 +126,60 @@ export function normalizeTitle(raw: string): string {
 // ---------------------------------------------------------------------------
 // Comparison
 
+type FieldStatus = "correct" | "wrong" | "missing";
+
 interface FieldResult {
   field: Field;
-  ok: boolean;
+  status: FieldStatus;
   expected: unknown;
   actual: unknown;
   hint?: string;
 }
 
+const near = (a: number, b: number) => Math.abs(a - b) < PRICE_TOLERANCE;
+const statusOf = (ok: boolean): FieldStatus => (ok ? "correct" : "wrong");
+
 function compareField(field: Field, gt: GroundTruthProduct, run: Product): FieldResult {
   const base = { field, expected: gt[field], actual: run[field] };
+  // Decision: null from the run means the provider did not return the field.
+  if (run[field] === null && gt[field] !== null) return { ...base, status: "missing" };
+
   switch (field) {
     case "title":
-      // TODO: decide on case, dash variants and truncated titles ("..."). Now: exact after normalisation.
-      return { ...base, ok: normalizeTitle(gt.title) === normalizeTitle(run.title) };
+      // Decision: exact after normalisation. Case, dash variants and truncation are wrong.
+      return { ...base, status: statusOf(normalizeTitle(gt.title) === normalizeTitle(run.title)) };
 
     case "price": {
-      const ok =
-        gt.price === null || run.price === null
-          ? gt.price === run.price
-          : Math.abs(gt.price - run.price) < PRICE_TOLERANCE;
-      if (ok || run.price === null) return { ...base, ok };
-      // TODO: decide if the top of a price range counts as correct. Now: only the lowest price does.
-      if (gt.priceMax !== null && Math.abs(gt.priceMax - run.price) < PRICE_TOLERANCE) {
-        return { ...base, ok, hint: "top of the price range" };
+      if (gt.price === null || run.price === null) return { ...base, status: statusOf(gt.price === run.price) };
+      if (near(gt.price, run.price)) return { ...base, status: "correct" };
+      // Decision: only the lowest price of a range is correct. The hints explain common mistakes.
+      if (gt.priceMax !== null && near(gt.priceMax, run.price)) {
+        return { ...base, status: "wrong", hint: "top of the price range" };
       }
-      if (gt.regularPrice !== null && gt.regularPrice !== gt.price && Math.abs(gt.regularPrice - run.price) < PRICE_TOLERANCE) {
-        return { ...base, ok, hint: "price before sale" };
+      if (gt.regularPrice !== null && gt.regularPrice !== gt.price && near(gt.regularPrice, run.price)) {
+        return { ...base, status: "wrong", hint: "price before sale" };
       }
-      return { ...base, ok };
+      return { ...base, status: "wrong" };
     }
 
     case "currency":
-      return { ...base, ok: gt.currency === run.currency };
+      return { ...base, status: statusOf(gt.currency === run.currency) };
 
     case "availability":
-      return { ...base, ok: gt.availability === run.availability };
+      return { ...base, status: statusOf(gt.availability === run.availability) };
 
     case "url":
-      // Products are matched by URL, so this is always true for a matched product.
-      return { ...base, ok: normalizeUrl(gt.url) === normalizeUrl(run.url) };
+      // Products are matched by URL, so this is always correct for a matched product.
+      return { ...base, status: statusOf(normalizeUrl(gt.url) === normalizeUrl(run.url)) };
   }
 }
 
 interface FieldStats {
   correct: number;
   wrong: number;
+  /** Product not found, or the run gave null where the ground truth has a value. */
   missing: number;
-  /** correct / expected products (missing products count as wrong). */
+  /** correct / expected products (missing and wrong both count against it). */
   accuracy: number;
 }
 
@@ -175,7 +188,10 @@ export interface EvaluateOptions {
   listingPage?: number;
 }
 
-/** The ground-truth products a run is scored on, and a label for the report. */
+/**
+ * The ground-truth products a run is scored on, a label for the report, and the URLs whose
+ * timing and usage count (with --listing-page N: only that page's URL, if the run fetched it).
+ */
 function scopeOf(gt: GroundTruth, run: LoadedRun, options: EvaluateOptions) {
   const gtKeys = new Set(gt.products.map((p) => normalizeUrl(p.url)));
 
@@ -186,7 +202,13 @@ function scopeOf(gt: GroundTruth, run: LoadedRun, options: EvaluateOptions) {
     }
     const onPage = new Set(page.productUrls.map(normalizeUrl));
     const expected = gt.products.filter((p) => onPage.has(normalizeUrl(p.url)));
-    return { gtKeys, expected, label: `listing page ${page.page} (${expected.length} products)` };
+    const pageUrls = run.perUrl.filter((u) => normalizeUrl(u.url) === normalizeUrl(page.url));
+    return {
+      gtKeys,
+      expected,
+      label: `listing page ${page.page} (${expected.length} products)`,
+      urls: pageUrls.length > 0 ? pageUrls : run.perUrl,
+    };
   }
 
   // A run of product pages only is scored on the products it requested;
@@ -194,18 +216,25 @@ function scopeOf(gt: GroundTruth, run: LoadedRun, options: EvaluateOptions) {
   const requested = new Set(run.perUrl.map((u) => normalizeUrl(u.url)));
   if (requested.size > 0 && [...requested].every((k) => gtKeys.has(k))) {
     const expected = gt.products.filter((p) => requested.has(normalizeUrl(p.url)));
-    return { gtKeys, expected, label: `${expected.length} requested product pages` };
+    return { gtKeys, expected, label: `${expected.length} requested product pages`, urls: run.perUrl };
   }
-  return { gtKeys, expected: gt.products, label: `whole category (${gt.products.length} products)` };
+  return { gtKeys, expected: gt.products, label: `whole category (${gt.products.length} products)`, urls: run.perUrl };
+}
+
+/** Sum of known values; null when no value is known. */
+function sumKnown(values: (number | null)[]): number | null {
+  const known = values.filter((v): v is number => v !== null);
+  return known.length === 0 ? null : round(known.reduce((a, b) => a + b, 0), 6);
 }
 
 export function evaluate(gt: GroundTruth, run: LoadedRun, options: EvaluateOptions = {}) {
-  const { gtKeys, expected, label } = scopeOf(gt, run, options);
+  const { gtKeys, expected, label, urls } = scopeOf(gt, run, options);
+  const wholeRun = urls.length === run.perUrl.length;
   const expectedKeys = new Set(expected.map((p) => normalizeUrl(p.url)));
 
   // Index the run by URL. A product's record from its own page wins over records
   // from other pages (listing, related products); otherwise the first record wins.
-  // TODO: fall back to title matching when a provider returns no URL or a wrong one.
+  // Decision: no fallback to title matching.
   const runByUrl = new Map<string, Product>();
   for (const u of run.perUrl) {
     const pageKey = normalizeUrl(u.url);
@@ -228,6 +257,7 @@ export function evaluate(gt: GroundTruth, run: LoadedRun, options: EvaluateOptio
   >;
   const missing: string[] = [];
   const mismatches: (FieldResult & { url: string })[] = [];
+  const missingFields: { url: string; field: Field; expected: unknown }[] = [];
   let allFieldsCorrect = 0;
 
   for (const g of expected) {
@@ -240,13 +270,10 @@ export function evaluate(gt: GroundTruth, run: LoadedRun, options: EvaluateOptio
     let productOk = true;
     for (const f of FIELDS) {
       const res = compareField(f, g, r);
-      if (res.ok) {
-        counts[f].correct++;
-      } else {
-        counts[f].wrong++;
-        productOk = false;
-        mismatches.push({ url: g.url, ...res });
-      }
+      counts[f][res.status]++;
+      if (res.status === "wrong") mismatches.push({ url: g.url, ...res });
+      if (res.status === "missing") missingFields.push({ url: g.url, field: f, expected: res.expected });
+      if (res.status !== "correct") productOk = false;
     }
     if (productOk) allFieldsCorrect++;
   }
@@ -255,7 +282,7 @@ export function evaluate(gt: GroundTruth, run: LoadedRun, options: EvaluateOptio
   const fields = Object.fromEntries(
     FIELDS.map((f) => [f, { ...counts[f], accuracy: ratio(counts[f].correct, total) }]),
   ) as Record<Field, FieldStats>;
-  const durations = run.perUrl.map((u) => u.durationMs);
+  const durations = urls.map((u) => u.durationMs);
   const gtAgeMs = run.startedAt === null ? Number.NaN : Date.parse(run.startedAt) - Date.parse(gt.fetchedAt);
 
   return {
@@ -278,21 +305,26 @@ export function evaluate(gt: GroundTruth, run: LoadedRun, options: EvaluateOptio
     },
     fields,
     urls: {
-      total: run.perUrl.length,
-      failed: run.perUrl.filter((u) => !u.ok).length,
+      total: urls.length,
+      failed: urls.filter((u) => !u.ok).length,
+      /** Timing and usage cover only these URLs when the scope is one listing page of a longer run. */
+      counted: urls.map((u) => u.url),
     },
     timingMs: {
-      total: run.durationMs,
+      total: wholeRun ? run.durationMs : sumKnown(durations),
       mean: durations.length ? round(durations.reduce((a, b) => a + b, 0) / durations.length) : null,
       p50: percentile(durations, 0.5),
       p95: percentile(durations, 0.95),
       max: durations.length ? Math.max(...durations) : null,
     },
-    usage: run.usage,
+    usage: wholeRun
+      ? run.usage
+      : { credits: sumKnown(urls.map((u) => u.usage.credits)), costUsd: sumKnown(urls.map((u) => u.usage.costUsd)) },
     missing,
     extra,
     outOfScope,
     mismatches,
+    missingFields,
   };
 }
 export type Evaluation = ReturnType<typeof evaluate>;

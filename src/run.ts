@@ -2,10 +2,10 @@
  * Full run for one provider through its API runner (path 2).
  * Saves data/runs/<provider>-api-<timestamp>.json.
  *
- *   npm run scrape -- <provider> [--target products|listing] [--limit N] [--dry-run]
+ *   npm run scrape -- <provider> [--target listing|products] [--limit N] [--dry-run]
  *
- *   --target products  the product pages from data/groundtruth.json (default, 69 URLs)
- *   --target listing   the category listing pages from data/groundtruth.json (4 URLs, 20 products each)
+ *   --target listing   the category listing pages from data/groundtruth.json (default, 4 URLs)
+ *   --target products  the product pages from data/groundtruth.json (69 URLs)
  *   --limit N          debug subset of N product pages: edge cases first (no price,
  *                      price range, on sale, not in stock), then the rest. Compare
  *                      providers on full runs only.
@@ -18,7 +18,7 @@ import { GROUNDTRUTH_PATH, GroundTruthSchema, type GroundTruthProduct } from "./
 import { PROVIDERS, ProviderNameSchema, saveRun, scrape } from "./runners/index.ts";
 import { safeLog } from "./secrets.ts";
 
-const TARGETS = ["products", "listing"] as const;
+const TARGETS = ["listing", "products"] as const;
 type Target = (typeof TARGETS)[number];
 
 const USAGE = `Usage: npm run scrape -- <${PROVIDERS.join("|")}> [--target ${TARGETS.join("|")}] [--limit N] [--dry-run]`;
@@ -45,7 +45,7 @@ async function main(): Promise<void> {
   const { values, positionals } = parseArgs({
     allowPositionals: true,
     options: {
-      target: { type: "string", default: "products" },
+      target: { type: "string", default: "listing" },
       limit: { type: "string" },
       "dry-run": { type: "boolean", default: false },
     },

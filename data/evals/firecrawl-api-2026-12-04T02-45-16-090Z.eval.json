@@ -1,0 +1,92 @@
+{
+  "provider": "firecrawl",
+  "path": "api",
+  "runStartedAt": "2026-12-04T02:45:16.090Z",
+  "groundTruthFetchedAt": "2026-12-04T02:43:14.706Z",
+  "groundTruthAgeHours": 0,
+  "scope": "whole category (69 products)",
+  "products": {
+    "expected": 69,
+    "matched": 69,
+    "missing": 0,
+    "extra": 0,
+    "outOfScope": 0,
+    "duplicates": 0,
+    "invalid": 0,
+    "allFieldsCorrect": 67,
+    "allFieldsAccuracy": 0.971
+  },
+  "fields": {
+    "title": {
+      "correct": 67,
+      "wrong": 2,
+      "missing": 0,
+      "accuracy": 0.971
+    },
+    "price": {
+      "correct": 69,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "currency": {
+      "correct": 69,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "availability": {
+      "correct": 69,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "url": {
+      "correct": 69,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    }
+  },
+  "urls": {
+    "total": 4,
+    "failed": 0,
+    "counted": [
+      "https://1dronas.lt/produkto-kategorija/orlaiviai/",
+      "https://1dronas.lt/produkto-kategorija/orlaiviai/page/2/",
+      "https://1dronas.lt/produkto-kategorija/orlaiviai/page/3/",
+      "https://1dronas.lt/produkto-kategorija/orlaiviai/page/4/"
+    ]
+  },
+  "timingMs": {
+    "total": 93726,
+    "mean": 23422,
+    "p50": 22510,
+    "p95": 29688,
+    "max": 29688
+  },
+  "usage": {
+    "credits": 20,
+    "costUsd": null
+  },
+  "missing": [],
+  "extra": [],
+  "outOfScope": [],
+  "mismatches": [
+    {
+      "url": "https://1dronas.lt/produktas/betafpv-meteor65-pro-ii-fpv-drono-surinkimo-rinkinys-developer-kit/",
+      "field": "title",
+      "expected": "BETAFPV Meteor65 Pro II – FPV drono surinkimo rinkinys (Developer Kit)",
+      "actual": "BETAFPV Meteor65 Pro II - FPV drono surinkimo rinkinys (Developer Kit)",
+      "status": "wrong"
+    },
+    {
+      "url": "https://1dronas.lt/produktas/betafpv-meteor75-pro-ii-fpv-drono-surinkimo-rinkinys-developer-kit/",
+      "field": "title",
+      "expected": "BETAFPV Meteor75 Pro II – FPV drono surinkimo rinkinys (Developer Kit)",
+      "actual": "BETAFPV Meteor75 Pro II - FPV drono surinkimo rinkinys (Developer Kit)",
+      "status": "wrong"
+    }
+  ],
+  "missingFields": []
+}

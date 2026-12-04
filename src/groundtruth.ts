@@ -14,7 +14,7 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { decodeHTML } from "entities";
 import { z } from "zod";
 import { runMain } from "./cli.ts";
-import { ProductSchema, type Availability } from "./schema.ts";
+import { AvailabilitySchema, ProductSchema, type Availability } from "./schema.ts";
 import { SHOP_ORIGIN, normalizeUrl } from "./url.ts";
 
 const STORE_API = `${SHOP_ORIGIN}/wp-json/wc/store/v1`;
@@ -34,6 +34,8 @@ export const GroundTruthProductSchema = ProductSchema.extend({
   id: z.number().int(),
   /** WooCommerce product type: simple, variable, ... */
   type: z.string(),
+  /** The shop always knows the stock state, so the ground truth never has null here. */
+  availability: AvailabilitySchema,
   /** Top of the price range when variations have different prices, else null. */
   priceMax: z.number().nonnegative().nullable(),
   /** Price before sale. Equal to price when the product is not on sale. */

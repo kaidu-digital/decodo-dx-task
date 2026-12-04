@@ -11,6 +11,7 @@
     "groundtruth": "node src/groundtruth.ts",
     "scrape": "node src/run.ts",
     "evaluate": "node src/evaluate.ts",
+    "compare": "node src/compare.ts",
     "test": "node --test \"src/**/*.test.ts\"",
     "typecheck": "tsc --noEmit"
   },

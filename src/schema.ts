@@ -22,7 +22,8 @@ export const ProductSchema = z.object({
     .string()
     .regex(/^[A-Z]{3}$/, "ISO 4217 code, 3 upper-case letters")
     .nullable(),
-  availability: AvailabilitySchema,
+  /** null when the provider did not return the field. */
+  availability: AvailabilitySchema.nullable(),
   /** Absolute URL of the product page. */
   url: z.url(),
 });
