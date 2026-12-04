@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# API keys. Never commit.
+.env
+.env.*
+!.env.example
+
+.DS_Store
+*.log

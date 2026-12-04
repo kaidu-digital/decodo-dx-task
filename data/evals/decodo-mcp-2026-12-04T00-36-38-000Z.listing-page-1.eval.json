@@ -1,0 +1,67 @@
+{
+  "provider": "decodo",
+  "path": "mcp",
+  "runStartedAt": "2026-12-04T00:36:38.932Z",
+  "groundTruthFetchedAt": "2026-12-04T00:18:04.558Z",
+  "groundTruthAgeHours": 0.3,
+  "scope": "listing page 1 (20 products)",
+  "products": {
+    "expected": 20,
+    "matched": 20,
+    "missing": 0,
+    "extra": 0,
+    "outOfScope": 0,
+    "duplicates": 0,
+    "invalid": 0,
+    "allFieldsCorrect": 20,
+    "allFieldsAccuracy": 1
+  },
+  "fields": {
+    "title": {
+      "correct": 20,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "price": {
+      "correct": 20,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "currency": {
+      "correct": 20,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "availability": {
+      "correct": 20,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    },
+    "url": {
+      "correct": 20,
+      "wrong": 0,
+      "missing": 0,
+      "accuracy": 1
+    }
+  },
+  "urls": {
+    "total": 0,
+    "failed": 0
+  },
+  "timingMs": {
+    "total": null,
+    "mean": null,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "usage": null,
+  "missing": [],
+  "extra": [],
+  "outOfScope": [],
+  "mismatches": []
+}
